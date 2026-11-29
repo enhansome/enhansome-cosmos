@@ -15,8 +15,8 @@
             "id": 179141420,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T05:46:05Z",
-            "open_issues": 23,
+            "last_commit": "2026-11-28T09:32:46Z",
+            "open_issues": 26,
             "owner": "cosmos",
             "repo": "gaia",
             "stars": 573,
@@ -48,7 +48,7 @@
             "open_issues": 248,
             "owner": "cosmos",
             "repo": "cosmos-sdk",
-            "stars": 7097,
+            "stars": 7095,
             "topics": [
               "blockchain",
               "cometbft",
@@ -77,7 +77,7 @@
             "open_issues": 49,
             "owner": "CosmWasm",
             "repo": "cosmwasm",
-            "stars": 1145,
+            "stars": 1146,
             "topics": [
               "cosmos-sdk",
               "rust",
@@ -630,7 +630,7 @@
                 "open_issues": 49,
                 "owner": "CosmWasm",
                 "repo": "cosmwasm",
-                "stars": 1145,
+                "stars": 1146,
                 "topics": [
                   "cosmos-sdk",
                   "rust",
@@ -870,7 +870,7 @@
             "language": "Python",
             "license": "CC-BY-4.0",
             "last_commit": "2026-11-27T09:01:21Z",
-            "open_issues": 142,
+            "open_issues": 145,
             "owner": "cosmos",
             "repo": "chain-registry",
             "stars": 572,
@@ -1264,8 +1264,8 @@
             "id": 705357782,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T22:04:52Z",
-            "open_issues": 25,
+            "last_commit": "2026-11-28T16:44:29Z",
+            "open_issues": 12,
             "owner": "bryanlabs",
             "repo": "cosmos-indexer-sdk",
             "stars": 36,
@@ -1337,7 +1337,7 @@
             "open_issues": 248,
             "owner": "cosmos",
             "repo": "cosmos-sdk",
-            "stars": 7097,
+            "stars": 7095,
             "topics": [
               "blockchain",
               "cometbft",
@@ -1435,7 +1435,7 @@
             "open_issues": 33,
             "owner": "evmos",
             "repo": "ethermint",
-            "stars": 1799,
+            "stars": 1798,
             "topics": [
               "blockchain",
               "cosmos-sdk",
@@ -1463,7 +1463,7 @@
             "open_issues": 49,
             "owner": "CosmWasm",
             "repo": "cosmwasm",
-            "stars": 1145,
+            "stars": 1146,
             "topics": [
               "cosmos-sdk",
               "rust",
@@ -1763,10 +1763,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T13:30:40Z",
-            "open_issues": 262,
+            "open_issues": 266,
             "owner": "quint-co",
             "repo": "quint",
-            "stars": 2231,
+            "stars": 2238,
             "topics": [
               "apalache",
               "formal-methods",
@@ -1797,7 +1797,7 @@
             "open_issues": 261,
             "owner": "apalache-mc",
             "repo": "apalache",
-            "stars": 633,
+            "stars": 634,
             "topics": [
               "apalache",
               "model-checking",
@@ -2065,7 +2065,7 @@
                 "open_issues": 248,
                 "owner": "cosmos",
                 "repo": "cosmos-sdk",
-                "stars": 7097,
+                "stars": 7095,
                 "topics": [
                   "blockchain",
                   "cometbft",
@@ -2584,7 +2584,7 @@
                 "open_issues": 61,
                 "owner": "crytic",
                 "repo": "building-secure-contracts",
-                "stars": 2488,
+                "stars": 2489,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:24:33.051Z"
@@ -2599,7 +2599,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:07:25.405Z",
+    "last_updated": "2026-11-29T00:46:58.575Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collection of Cosmos related resources",
